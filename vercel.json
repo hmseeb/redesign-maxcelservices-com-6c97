@@ -139,6 +139,11 @@
       "source": "/resources/maintenance/",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "https://vision.leadrai.com/site-admin/site-99a5dbbc87d6c7c0936c4e26cb31220ff0d0",
+      "permanent": false
     }
   ]
 }
