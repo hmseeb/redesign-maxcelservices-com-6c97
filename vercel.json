@@ -1,0 +1,144 @@
+{
+  "redirects": [
+    {
+      "source": "/commercial",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/property-managers",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/property-managers/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/hvac",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/hvac/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/cooling",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/cooling/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/heating",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/heating/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/plumbing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/plumbing/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/electrical",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/electrical/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/indoor-air-quality",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/indoor-air-quality/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-maxcel",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-maxcel/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/leadership",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/leadership/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/homeowner",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/homeowner/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/maintenance",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/maintenance/",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
