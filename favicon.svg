@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Maxcel Services">
+  <rect width="64" height="64" rx="10" fill="#14171a"/>
+  <path d="M12 44V26l10-8 10 8v18H24V33h-4v11z" fill="#ffffff"/>
+  <path d="M34 44V24l9-7 9 7v20H34z" fill="#f58220"/>
+</svg>
