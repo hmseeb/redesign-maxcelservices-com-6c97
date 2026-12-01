@@ -245,16 +245,20 @@ export function postCard(p, { lazy = true } = {}) {
   </li>`;
 }
 
-export function blogTeaser() {
+export function learnTeaser() {
   return `<section class="sec">
     <div class="wrap">
       ${secHead({
         eyebrow: 'Learn',
         h: 'Understand your home systems.',
-        lead: 'Seasonal tips and plain-language guides from Maxcel technicians across the DMV.',
-        link: ['/blog/', 'All articles'],
+        lead: 'Plain-language guides and straight answers from Maxcel technicians across the DMV.',
+        link: ['/resources/', 'All resources'],
       })}
-      <ul class="pcards">${POSTS.slice(0, 3).map((p) => postCard(p)).join('')}</ul>
+      <div class="trio">
+        <a class="trio__i" href="/resources/"><span class="trio__k">Guides</span><span class="trio__t">Homeowner guides</span><span class="trio__d">Practical reads on air, water, and power systems.</span><span class="trio__go">Open${icon('arrow')}</span></a>
+        <a class="trio__i" href="/faq/"><span class="trio__k">FAQ</span><span class="trio__t">Pricing &amp; coverage</span><span class="trio__d">Straight answers on service, booking, and what we charge.</span><span class="trio__go">Open${icon('arrow')}</span></a>
+        <a class="trio__i" href="/tools/"><span class="trio__k">Tool</span><span class="trio__t">Systems guide</span><span class="trio__d">Two questions that point you to the right next step.</span><span class="trio__go">Open${icon('arrow')}</span></a>
+      </div>
       <div class="guidestrip">
         <p class="guidestrip__h">Working out what something will cost?</p>
         <ul class="guidestrip__list">

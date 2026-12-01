@@ -6,7 +6,7 @@ import {
 } from './layout.mjs';
 import {
   secHead, ctaRow, servicesShowcase, symptomRouter, whyMaxcel, journey, dealsBlock,
-  locationsBlock, testimonials, blogTeaser, brandsBlock, serviceCard, postCard,
+  locationsBlock, testimonials, learnTeaser, brandsBlock, serviceCard, postCard,
   capList, symptomStrip, valueTrio, proofPair, chipsRow,
 } from './blocks.mjs';
 
@@ -132,7 +132,7 @@ export function home() {
     </div>
   </section>
 
-  ${blogTeaser()}
+  ${learnTeaser()}
   ${brandsBlock()}
   ${faqBlock(FAQS, { lead: 'Six questions DMV homeowners ask us most. Still stuck? Call anytime.' })}
 

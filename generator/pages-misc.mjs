@@ -439,7 +439,7 @@ ${breadcrumb([['/', 'Home'], ['/faq/', 'FAQ']])}
       ${secHead({ eyebrow: 'Keep exploring', h: 'More ways to decide with confidence', link: ['/resources/', 'All resources'] })}
       <div class="trio">
         <a class="trio__i" href="/resources/"><span class="trio__k">Guides</span><span class="trio__t">Homeowner guides</span><span class="trio__d">Practical reads on air, water, and power systems.</span><span class="trio__go">Open${icon('arrow')}</span></a>
-        <a class="trio__i" href="/blog/"><span class="trio__k">Blog</span><span class="trio__t">Seasonal tips</span><span class="trio__d">Advice from Maxcel technicians across the DMV.</span><span class="trio__go">Open${icon('arrow')}</span></a>
+        <a class="trio__i" href="/case-studies/"><span class="trio__k">Proof</span><span class="trio__t">Case studies</span><span class="trio__d">Real Maxcel projects across the DMV, start to finish.</span><span class="trio__go">Open${icon('arrow')}</span></a>
         <a class="trio__i" href="/tools/"><span class="trio__k">Tool</span><span class="trio__t">Systems guide</span><span class="trio__d">Two questions that point you to the right next step.</span><span class="trio__go">Open${icon('arrow')}</span></a>
       </div>
     </div>
@@ -481,13 +481,6 @@ ${breadcrumb([['/', 'Home'], ['/resources/', 'Resources']])}
       <div class="trio">
         ${GUIDES.map((g) => `<a class="trio__i" href="/guides/${g.slug}/"><span class="trio__k">${esc(g.eyebrow.replace('Cost guide · ', ''))}</span><span class="trio__t">${esc(g.title)}</span><span class="trio__d">${esc(g.summary)}</span><span class="trio__go">Read guide${icon('arrow')}</span></a>`).join('')}
       </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      ${secHead({ eyebrow: 'From the blog', h: 'Recent articles', link: ['/blog/', 'All articles'] })}
-      <ul class="pcards">${POSTS.slice(0, 3).map((p) => postCard(p)).join('')}</ul>
     </div>
   </section>
 

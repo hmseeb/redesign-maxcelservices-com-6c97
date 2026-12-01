@@ -203,7 +203,6 @@ export function footer() {
           <li><a href="/case-studies/">Case studies</a></li>
           <li><a href="/careers/">Careers</a></li>
           <li><a href="/resources/">Resources</a></li>
-          <li><a href="/blog/">Blog</a></li>
           <li><a href="/faq/">FAQ</a></li>
           <li><a href="/tools/">Systems guide tool</a></li>
         </ul>

@@ -565,12 +565,12 @@ export const BRANDS = ['Carrier', 'Trane', 'Lennox', 'Rheem', 'Goodman', 'Bryant
 export const RESOURCE_GUIDES = [
   ['Start here', 'Homeowner systems guide', 'How air, water, and power work together in a DMV home.', '/tools/'],
   ['Air systems', 'HVAC guide', 'Heating, cooling, and airflow basics for year-round comfort.', '/services/hvac/'],
-  ['Summer readiness', 'Cooling guide', 'What to watch when AC struggles in DMV heat and humidity.', '/blog/ac-efficiency-dmv-summer/'],
-  ['Winter readiness', 'Heating guide', 'Furnace and heat pump basics when cold weather hits.', '/blog/heat-pump-winter-tips/'],
+  ['Summer readiness', 'Cooling guide', 'What to watch when AC struggles in DMV heat and humidity.', '/services/cooling/'],
+  ['Winter readiness', 'Heating guide', 'Furnace and heat pump basics when cold weather hits.', '/services/heating/'],
   ['Water systems', 'Plumbing guide', 'Leaks, drains, and water heaters without dangerous DIY.', '/guides/plumbing-cost/'],
   ['Power systems', 'Electrical guide', 'When to stop DIY and call a licensed electrician.', '/guides/electrical-cost/'],
-  ['Air you breathe', 'Indoor air quality guide', 'Humidity, filtration, and cleaner air in sealed DMV homes.', '/blog/indoor-air-quality-guide/'],
-  ['Stay ahead', 'Maintenance guide', 'Why planned care beats waiting for a breakdown.', '/blog/maintenance-contract-savings/'],
+  ['Air you breathe', 'Indoor air quality guide', 'Humidity, filtration, and cleaner air in sealed DMV homes.', '/services/indoor-air-quality/'],
+  ['Stay ahead', 'Maintenance guide', 'Why planned care beats waiting for a breakdown.', '/services/maintenance/'],
 ];
 
 /* ------------------------------------------------------------ navigation */
@@ -598,7 +598,7 @@ export const NAV = [
   {
     label: 'Resources', href: '/resources/',
     panels: [
-      { title: 'Learn', links: [['/blog/', 'Blog'], ['/faq/', 'FAQ'], ['/resources/', 'Homeowner guides'], ['/tools/', 'Systems guide tool']] },
+      { title: 'Learn', links: [['/resources/', 'Homeowner guides'], ['/faq/', 'FAQ'], ['/tools/', 'Systems guide tool']] },
       { title: 'Cost guides', links: GUIDES.map((g) => [`/guides/${g.slug}/`, g.eyebrow.replace('Cost guide · ', '') + ' costs']) },
       { title: 'Proof', links: [['/case-studies/', 'Case studies'], ['/about/', 'Why Maxcel'], ['/careers/', 'Careers']] },
     ],
