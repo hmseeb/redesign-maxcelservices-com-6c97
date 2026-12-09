@@ -230,6 +230,7 @@ export function footer() {
   <a class="callbar__alt" href="${CTA.secondaryHref}">Estimate</a>
 </div>
 <script src="/app.js" defer></script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b19e72165c5cebbb1b982a6"></script>
 </body>
 </html>`;
 }
